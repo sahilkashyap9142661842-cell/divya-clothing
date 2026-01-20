@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DIVYA | Luxury Clothing</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial,sans-serif}
+    body{background:#0b0b0b;color:#fff}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;border-bottom:1px solid #222}
+    header h1{letter-spacing:4px}
+    nav a{color:#aaa;margin-left:30px;text-decoration:none}
+    nav a:hover{color:#fff}
+    .hero{height:90vh;display:flex;justify-content:center;align-items:center;text-align:center}
+    .hero h2{font-size:52px;letter-spacing:4px}
+    .hero p{color:#aaa;margin:20px 0 40px}
+    button{padding:14px 40px;border:none;font-weight:600;cursor:pointer}
+    .products{padding:80px 60px}
+    .products h3{text-align:center;margin-bottom:60px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px}
+    .card{background:#111;padding:20px;border:1px solid #222}
+    footer{text-align:center;padding:40px;border-top:1px solid #222;color:#777}
+  </style>
+</head>
+<body>
+<header>
+  <h1>DIVYA</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>LUXURY REDEFINED</h2>
+    <p>Where elegance meets exclusivity</p>
+    <button>SHOP NOW</button>
+  </div>
+</section>
+
+<section class="products">
+  <h3>NEW COLLECTION</h3>
+  <div class="grid">
+    <div class="card"><h4>Black Silk Shirt</h4><p>₹7,999</p></div>
+    <div class="card"><h4>Luxury Blazer</h4><p>₹14,999</p></div>
+    <div class="card"><h4>Signature Hoodie</h4><p>₹6,499</p></div>
+  </div>
+</section>
+
+<footer>© 2026 DIVYA — Luxury Clothing Brand</footer>
+</body>
+</html>
